@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="Name">Nombre</label>
+        <input id="Name" name="correo" type="text" required>
+        
+        <label for="Email">Correo electronico</label>
+        <input id="Email" name="correo" type="email" required>
+
+        <label for="incidencia">Tipo de incidencia</label>
+        <select id="incidencia" name="incidencia" required>
+            <option value="">Escoge tu incidencia</option>
+            <option>Problemas con el WIFI</option>
+            <option>Problemas con la CPU</option>
+        </select>
+
+        <label for="problema">Descripcion del problema</label>
+        <textarea id="problema" name="problema" required></textarea>
+
+        <button type="submit">Enviar solicitud</button>
+    </form>
+</body>
+</html>
